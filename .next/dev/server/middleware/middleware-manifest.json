@@ -1,0 +1,31 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/guichetuniqueagricole12_26646dbc._.js",
+        "server/edge/chunks/[root-of-the-server]__f2b15f93._.js",
+        "server/edge/chunks/turbopack-guichetuniqueagricole12_edge-wrapper_87dc85d7.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/((?!api|_next/static|_next/image|favicon.ico).*){(\\\\.json)}?",
+          "originalSource": "/((?!api|_next/static|_next/image|favicon.ico).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "jhPQeJ8njnbjfXYH2vEza/iFjp87wnbXWVeBdzka0tY=",
+        "__NEXT_PREVIEW_MODE_ID": "a09cb653338bfa98beed0c9490571da1",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "ba5363893460625318deb6de36f00118e70919fd9e3cd58643c0891ec1f6ed8b",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "9050d02c550170fafa35c2b5e03fb4b51bb0d146a0c5d03a88ad81111864d53b"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/middleware.ts"],"sourcesContent":["import { NextResponse } from \"next/server\"\nimport type { NextRequest } from \"next/server\"\n\nexport function middleware(request: NextRequest) {\n  // This is a simplified middleware for demonstration\n  // In production, you would validate JWT tokens or session cookies\n\n  const { pathname } = request.nextUrl\n\n  // Public routes that don't require authentication\n  const publicRoutes = [\"/login\", \"/\"]\n\n  if (publicRoutes.includes(pathname)) {\n    return NextResponse.next()\n  }\n\n  // For protected routes, check authentication\n  // In a real app, you would check for valid session/token\n  // For now, we'll just allow all requests through\n  return NextResponse.next()\n}\n\nexport const config = {\n  matcher: [\"/((?!api|_next/static|_next/image|favicon.ico).*)\"],\n}\n"],"names":[],"mappings":";;;;;;AAAA;AAAA;;AAGO,SAAS,WAAW,OAAoB;IAC7C,oDAAoD;IACpD,kEAAkE;IAElE,MAAM,EAAE,QAAQ,EAAE,GAAG,QAAQ,OAAO;IAEpC,kDAAkD;IAClD,MAAM,eAAe;QAAC;QAAU;KAAI;IAEpC,IAAI,aAAa,QAAQ,CAAC,WAAW;QACnC,OAAO,2NAAY,CAAC,IAAI;IAC1B;IAEA,6CAA6C;IAC7C,yDAAyD;IACzD,iDAAiD;IACjD,OAAO,2NAAY,CAAC,IAAI;AAC1B;AAEO,MAAM,SAAS;IACpB,SAAS;QAAC;KAAoD;AAChE"}}]
+}
